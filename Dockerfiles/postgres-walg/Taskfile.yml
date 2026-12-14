@@ -1,0 +1,23 @@
+version: '3'
+
+includes:
+  root:
+    taskfile: ../../Taskfile.yml
+    dir: ../..  # run those
+    flatten: true
+
+
+tasks:
+
+  up:
+    cmds:
+      - |
+        {{.TASKFILE_DIR}}/docker-compose up -d
+  down:
+    cmds:
+      - |
+        {{.TASKFILE_DIR}}/docker-compose down
+  shell:
+    cmds:
+      - |
+        {{.TASKFILE_DIR}}/docker-compose exec postgres-walg bash

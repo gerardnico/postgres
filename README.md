@@ -1,6 +1,6 @@
 # Postgres Images
 
-This project contains 2 images for postgres PIT backup and recovery.
+This project contains 2 images for Postgres PIT backup and recovery.
 
 * [wal-g](Dockerfiles/postgres-walg/README-walg.md) for a physical backup based on `wal-g`
 * [restic](Dockerfiles/postgres-restic/README-restic.md) for a logical backup based on `pg_dump` and restic (deprecated

@@ -98,6 +98,7 @@ RUN apt-get update && \
     apt-get install --no-install-recommends -y \
         bash \
         curl \
+        jq \
         ca-certificates \
         unzip \
         bzip2 && \
